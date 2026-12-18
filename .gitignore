@@ -1,8 +1,10 @@
-# .NET build outputs
+# .NET build & publish outputs
 [Bb]in/
 [Oo]bj/
 [Dd]ebug/
+[Dd]ebugPublic/
 [Rr]elease/
+[Rr]eleases/
 x64/
 x86/
 [Aa][Rr][Mm]/
@@ -10,17 +12,26 @@ x86/
 bld/
 [Ll]og/
 [Ll]ogs/
+publish/
+artifacts/
+project.lock.json
+project.fragment.lock.json
 
 # NuGet packages
-/packages/
+**/packages/*
+!**/packages/build/
 *.nupkg
 *.snupkg
+*.nuget.props
+*.nuget.targets
+*.nuget.cache
 
 # JetBrains Rider & ReSharper
 .idea/
 *.iml
+*.sln.iml
 riderModule.iml
-/_ReSharper.Caches/
+_ReSharper.Caches/
 _ReSharper*/
 *.[Rr]e[Ss]harper
 *.DotSettings.user
@@ -32,22 +43,43 @@ _ReSharper*/
 *.user
 *.userosscache
 *.sln.docstates
+*.slnx.user
+*.csproj.user
 
 # SQLite local database files
 *.db
 *.db-shm
 *.db-wal
+*.db-journal
 *.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
 *.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.sqlite3-journal
 
 # Test results & coverage
 TestResults/
 coverage*/
 *.coverage
+*.coveragexml
 
-# Environment & OS files
+# Secrets, environment & OS files
 .env
 .env.*
 !.env.example
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.cer
+*.tmp
+*.bak
+*.swp
+*~
 .DS_Store
 Thumbs.db
+Desktop.ini
+
